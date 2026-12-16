@@ -1,6 +1,6 @@
 cask "sidekick" do
-  version "0.4.0"
-  sha256 "9fbf7c96a275fce79d19996024c6443cd62458a28d23da7e4473b84d10ffd9d8"
+  version "0.4.1"
+  sha256 "c0633a7168ea01edb8719b7ffa178abd7989effe81d1e894078e8ebe1d6e25aa"
 
   url "https://github.com/jonnilundy/sidekick/releases/download/v#{version}/Sidekick-#{version}.zip"
   name "Sidekick"
